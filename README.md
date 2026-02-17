@@ -170,7 +170,7 @@ Podczas samej gry musisz unikać przeciwników i strzelać do nich, dbając jedn
 
 Znaczenie elementów interfejsu (HUD):
 
-- **Lewy górny róg:** Aktualny** wynik **punktowy. Zwiększa się po każdym trafieniu przeciwnika. Trafienie rakietą w wielu wrogów punktuje za każdego z nich.
+- **Lewy górny róg:** Aktualny **wynik** punktowy. Zwiększa się po każdym trafieniu przeciwnika. Trafienie rakietą w wielu wrogów punktuje za każdego z nich.
 - **Lewy dolny róg:** Numer obecnego **poziomu** oraz wskaźnik **amunicji**. Wskaźnik pokazuje, ile strzałów Ci zostało względem maksymalnej pojemności. Gdy magazynek będzie pusty, ikona zacznie migać na czerwono, a przy próbie strzału usłyszysz sygnał błędu.
 - **Prawy górny róg:** Pasek zdrowia w postaci **serduszek**. Masz maksymalnie 3 życia. Utrata życia powoduje krótką animację „pękania" serduszka, które zmienia kolor na szary.
 - **Prawa strona (poniżej serc):** Kiedy zbierzesz jakiegoś power-upa (np. Rakiety lub Zatrzymanie czasu), w tym miejscu pojawi się jego ikona oraz ubywający pasek czasu trwania efektu.
